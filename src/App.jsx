@@ -1,4 +1,5 @@
 import Counter from './counter';
+import Batmans from './Batmans';
 import './App.css'
 
 function App() {
@@ -19,6 +20,7 @@ function App() {
     <>
 
     <h1>Get started</h1>
+    <Batmans></Batmans>
 
     <Counter></Counter>
     <button onClick={handleClick}>Click Me</button>
